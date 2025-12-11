@@ -1,0 +1,13 @@
+// 1.import packages
+// 2.src folder=>controller,middleware,models,route folders
+// 3.app.js,in package.json type:module for modern import and export.
+// 4.we have socket server at different and express instance is different.to connect them we use createServer.
+// 5.mongodb connection.
+// 6.import packages related to socket io .
+// 7. Creating new server by importing socketManager.js
+// 8. create user.route.js for different different routes 
+// 9.create models user and Meeting.
+// 10.authentication route.created regiser user in usercontroller
+
+
+// Home=>Login=>Home=>Meeting

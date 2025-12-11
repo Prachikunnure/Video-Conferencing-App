@@ -1,0 +1,29 @@
+=>sockets:one of the end of the connection.where end point is combo of ip and port number.
+=>protocols:TCP And UDP for communication. Check this on net.
+         TCP: Reliable,slow, brower and googleDrive ,connection-based 
+         UDP:fast,reliable , better for the vedio call and audio call ,connectionless.
+=> WebRTC: 1.Web realtime communication for video communication
+           2. It is bidirectional cz with only one connection we can make communication
+           3. signling, connection, securing communicationg
+           4. Architectures peer to peer, SFU and MCU
+
+1.Start with Project : Vedio Call
+2.Backend: basic install packages npm init ,express,mongoose,nodemon,bcrypt,httpstatus
+3. update this in package.json ..."scripts": {
+    "dev":" nodemon src/app.js",
+    "start":"node src/app.js",
+    "prod":"pm2 src/app.js"
+  },
+4. create  controller ,middleware,models,routes folder.
+5. in controller create socketManager for call managment contains connection to the call ,diaplaying msg to other members ,disconnect.
+6.export this created component in app as object.
+7.create user authentication and export in userRouter. as a component.
+
+
+8.Now create Frontend create a react app.
+then in src add context,pages,utils.
+9. in pages create landingpage.
+10. we are going to use react router dom package for import compents created in different folder and then using as a route 
+11.install mui for npm install @mui/material @emotion/react @emotion/styled
+12 install axios,http status
+13 For authentication page get template from material Ui ->templates->(there are multiple components in form of gitcode )->go to signInSide code and copy that from github.
